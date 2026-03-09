@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../demo-backend-api"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
